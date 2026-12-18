@@ -26,11 +26,10 @@
   "homepage": "https://houstel-pk.github.io/hostel-calculators/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/houstel-pk/houstel-pk.github.io.git",
-    "directory": "hostel-calculators"
+    "url": "git+https://github.com/houstel-pk/hostel-calculators.git"
   },
   "bugs": {
-    "url": "https://github.com/houstel-pk/houstel-pk.github.io/issues"
+    "url": "https://github.com/houstel-pk/hostel-calculators/issues"
   },
   "author": "Houstel.pk <hello@houstel.pk> (https://houstel.pk)",
   "license": "MIT",
