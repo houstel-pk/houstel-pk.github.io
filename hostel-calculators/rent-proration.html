@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prorated Rent Calculator for Hostels and Rooms (Pakistan)</title>
+<meta name="description" content="Work out rent for a part month when a resident moves in or out mid-month. Each month is priced by its own number of days, or by a simple 30-day rule.">
+<link rel="canonical" href="https://houstel-pk.github.io/hostel-calculators/rent-proration.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Prorated Rent Calculator for Hostels and Rooms (Pakistan)">
+<meta property="og:description" content="Work out rent for a part month when a resident moves in or out mid-month. Each month is priced by its own number of days, or by a simple 30-day rule.">
+<meta property="og:url" content="https://houstel-pk.github.io/hostel-calculators/rent-proration.html">
+<meta property="og:image" content="https://houstel-pk.github.io/hostel-calculators/assets/og.png">
+<link rel="icon" href="assets/icon-128.png" type="image/png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-calc="proration">
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img src="assets/icon-128.png" alt="" width="32" height="32">Hostel Calculators</a>
+<nav aria-label="Calculators"><a href="index.html">All tools</a><a href="rent-proration.html" aria-current="page">Prorated rent</a><a href="bill-splitter.html">Bill splitter</a><a href="occupancy.html">Occupancy</a><a href="hostel-profit.html">Profit</a><a href="deposit-refund.html">Deposit</a><a href="late-fee.html">Late fee</a></nav>
+</div></header>
+<main class="wrap">
+<h1>Prorated rent calculator</h1>
+<p class="lead">A resident moves in on the 16th, or leaves on the 9th. How much rent is fair? Enter the monthly rent and the dates.</p>
+<div class="calc">
+<form id="f" class="card" autocomplete="off">
+<label for="rent">Monthly rent (Rs)</label>
+<input id="rent" name="rent" inputmode="numeric" value="16000">
+<div class="row2">
+<div><label for="from">First day charged</label><input id="from" name="from" type="date"></div>
+<div><label for="to">Last day charged</label><input id="to" name="to" type="date"></div>
+</div>
+<label for="method">How to count a day</label>
+<select id="method" name="method">
+<option value="actual">Days in that month (28 to 31)</option>
+<option value="thirty">Always 30 days</option>
+</select>
+<p class="note">Both dates are counted. A full calendar month always costs exactly the monthly rent.</p>
+</form>
+<section id="out" class="card result" aria-live="polite"></section>
+</div>
+<h2>Questions</h2>
+<h3>Which method is fairer?</h3><p>Counting the real days in each month is exact: a day in February costs a little more than a day in January because the rent is the same for fewer days. The 30-day rule is simpler to explain and is common in hostels. Pick one and write it in your hostel rules so every resident is charged the same way.</p><h3>What about a stay that crosses two months?</h3><p>The calculator prices each month by its own days and adds them, so a stay from 22 January to 7 February is 10 days of January plus 7 days of February.</p><h3>Do mess, AC or bills change this?</h3><p>Prorate only charges that are monthly. If mess is charged per meal or bills are split by use, work those out separately, for example with the <a href="bill-splitter.html">bill splitter</a>.</p>
+<div class="cta"><p>Running a hostel? <a href="https://houstel.pk/guide/rent-and-payments">Houstel works out move-in rent, dues and receipts for every resident</a> and sends WhatsApp reminders, in English or Urdu.</p></div>
+</main>
+<footer><div class="wrap">
+<p>Free and open source (MIT). Code, tests and the JavaScript library: <a href="https://github.com/houstel-pk/houstel-pk.github.io/tree/main/hostel-calculators">github.com/houstel-pk</a>.
+Made by <a href="https://houstel.pk">Houstel.pk</a>, where students find hostels across Pakistan and owners run them with
+<a href="https://houstel.pk/hostel-management-system">Houstel's hostel management software</a>.</p>
+<p>Results are estimates to help you plan. Nothing you type leaves your browser.</p>
+</div></footer>
+<script type="module" src="assets/ui.js"></script>
+</body>
+</html>

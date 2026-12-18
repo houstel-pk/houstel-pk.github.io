@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Electricity Bill Splitter for Hostels and Shared Rooms</title>
+<meta name="description" content="Split an electricity, gas or internet bill between rooms or people: equally, by days stayed, or by sub-meter units with common use shared fairly. Shares add up to the bill exactly.">
+<link rel="canonical" href="https://houstel-pk.github.io/hostel-calculators/bill-splitter.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Electricity Bill Splitter for Hostels and Shared Rooms">
+<meta property="og:description" content="Split an electricity, gas or internet bill between rooms or people: equally, by days stayed, or by sub-meter units with common use shared fairly. Shares add up to the bill exactly.">
+<meta property="og:url" content="https://houstel-pk.github.io/hostel-calculators/bill-splitter.html">
+<meta property="og:image" content="https://houstel-pk.github.io/hostel-calculators/assets/og.png">
+<link rel="icon" href="assets/icon-128.png" type="image/png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-calc="bills">
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img src="assets/icon-128.png" alt="" width="32" height="32">Hostel Calculators</a>
+<nav aria-label="Calculators"><a href="index.html">All tools</a><a href="rent-proration.html">Prorated rent</a><a href="bill-splitter.html" aria-current="page">Bill splitter</a><a href="occupancy.html">Occupancy</a><a href="hostel-profit.html">Profit</a><a href="deposit-refund.html">Deposit</a><a href="late-fee.html">Late fee</a></nav>
+</div></header>
+<main class="wrap">
+<h1>Electricity bill splitter</h1>
+<p class="lead">Split one bill between rooms or people. Use sub-meter units if rooms have their own meters, days stayed if someone was away, or an equal split.</p>
+<div class="calc">
+<form id="f" class="card" autocomplete="off">
+<label for="total">Bill amount (Rs)</label>
+<input id="total" name="total" inputmode="numeric" value="45000">
+<label for="mode">Split by</label>
+<select id="mode" name="mode">
+<option value="units">Sub-meter units per room</option>
+<option value="days">Days each person stayed</option>
+<option value="equal">Equally per person</option>
+</select>
+<div id="meter-wrap">
+<label for="meter">Main meter units <span class="hint">(optional: the extra over the sub-meters is common use)</span></label>
+<input id="meter" name="meter" inputmode="numeric" value="420">
+</div>
+<label>Rooms or people <span class="hint">(name, <span id="col-head-x">Units</span>, people)</span></label>
+<div id="people" class="rows"></div>
+<template id="person-row"><div class="r">
+<input name="pname" aria-label="Name">
+<input name="x" inputmode="decimal" aria-label="Units or days">
+<input name="people" inputmode="numeric" aria-label="People in this room">
+<button type="button" class="x" aria-label="Remove">&times;</button>
+</div></template>
+<p><button type="button" id="add" class="ghost">+ Add a room</button></p>
+</form>
+<section id="out" class="card result" aria-live="polite"></section>
+</div>
+<h2>Questions</h2>
+<h3>What is "common use"?</h3><p>The main meter usually reads more than the room sub-meters added together: corridor lights, the water motor, the kitchen and the TV room. The calculator shares that extra by headcount, so a room of three pays more of it than a room of one.</p><h3>Why do shares add up exactly?</h3><p>Rupees are split with the largest remainder method, so the total of all shares is always the bill amount. No one pays for a rounding error.</p><h3>Does this include the latest tariff?</h3><p>You enter the bill amount, so taxes, fuel adjustment and slab rates are already inside it. The rate per unit shown is simply the bill divided by the main meter units.</p>
+<div class="cta"><p>Houstel can <a href="https://houstel.pk/guide/electricity">read room meters and add each resident's share to their monthly dues</a>, so nobody has to split bills by hand.</p></div>
+</main>
+<footer><div class="wrap">
+<p>Free and open source (MIT). Code, tests and the JavaScript library: <a href="https://github.com/houstel-pk/houstel-pk.github.io/tree/main/hostel-calculators">github.com/houstel-pk</a>.
+Made by <a href="https://houstel.pk">Houstel.pk</a>, where students find hostels across Pakistan and owners run them with
+<a href="https://houstel.pk/hostel-management-system">Houstel's hostel management software</a>.</p>
+<p>Results are estimates to help you plan. Nothing you type leaves your browser.</p>
+</div></footer>
+<script type="module" src="assets/ui.js"></script>
+</body>
+</html>

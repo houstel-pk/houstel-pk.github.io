@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Late Rent Fee Calculator: Flat, Per Day or Percent</title>
+<meta name="description" content="Calculate a late rent fee with a grace period: a flat fine, a fee per late day or a percent of the rent, with an optional cap.">
+<link rel="canonical" href="https://houstel-pk.github.io/hostel-calculators/late-fee.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Late Rent Fee Calculator: Flat, Per Day or Percent">
+<meta property="og:description" content="Calculate a late rent fee with a grace period: a flat fine, a fee per late day or a percent of the rent, with an optional cap.">
+<meta property="og:url" content="https://houstel-pk.github.io/hostel-calculators/late-fee.html">
+<meta property="og:image" content="https://houstel-pk.github.io/hostel-calculators/assets/og.png">
+<link rel="icon" href="assets/icon-128.png" type="image/png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-calc="latefee">
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img src="assets/icon-128.png" alt="" width="32" height="32">Hostel Calculators</a>
+<nav aria-label="Calculators"><a href="index.html">All tools</a><a href="rent-proration.html">Prorated rent</a><a href="bill-splitter.html">Bill splitter</a><a href="occupancy.html">Occupancy</a><a href="hostel-profit.html">Profit</a><a href="deposit-refund.html">Deposit</a><a href="late-fee.html" aria-current="page">Late fee</a></nav>
+</div></header>
+<main class="wrap">
+<h1>Late rent fee calculator</h1>
+<p class="lead">Rent was due on the 5th and paid on the 12th. What late fee do your rules allow? Set the rule, the grace days and an optional cap.</p>
+<div class="calc">
+<form id="f" class="card" autocomplete="off">
+<label for="amount">Rent due (Rs)</label>
+<input id="amount" name="amount" inputmode="numeric" value="16000">
+<div class="row2">
+<div><label for="due">Due date</label><input id="due" name="due" type="date"></div>
+<div><label for="paid">Paid on</label><input id="paid" name="paid" type="date"></div>
+</div>
+<div class="row2">
+<div><label for="rule">Rule</label><select id="rule" name="rule">
+<option value="perDay">Fee per late day</option>
+<option value="flat">One flat fee</option>
+<option value="percent">Percent of rent</option>
+</select></div>
+<div><label for="value">Fee (Rs, or % of rent)</label><input id="value" name="value" inputmode="decimal" value="100"></div>
+</div>
+<div class="row2">
+<div><label for="grace">Grace days</label><input id="grace" name="grace" inputmode="numeric" value="2"></div>
+<div><label for="cap">Highest fee <span class="hint">(optional)</span></label><input id="cap" name="cap" inputmode="numeric" value=""></div>
+</div>
+</form>
+<section id="out" class="card result" aria-live="polite"></section>
+</div>
+<h2>Questions</h2>
+<h3>Is a late fee a good idea?</h3><p>A small, clear fee that residents agreed to in writing helps rent arrive on time. A large or surprise fine mostly causes arguments. Reminders before the due date often work better than fines.</p><h3>What is a grace period?</h3><p>Days after the due date with no fee, for example because salaries arrive late. A fee per day only starts counting after the grace days.</p>
+<div class="cta"><p>Houstel sends <a href="https://houstel.pk/guide/dues-and-reminders">rent reminders before and after the due date</a> on WhatsApp, so fewer payments are late in the first place.</p></div>
+</main>
+<footer><div class="wrap">
+<p>Free and open source (MIT). Code, tests and the JavaScript library: <a href="https://github.com/houstel-pk/houstel-pk.github.io/tree/main/hostel-calculators">github.com/houstel-pk</a>.
+Made by <a href="https://houstel.pk">Houstel.pk</a>, where students find hostels across Pakistan and owners run them with
+<a href="https://houstel.pk/hostel-management-system">Houstel's hostel management software</a>.</p>
+<p>Results are estimates to help you plan. Nothing you type leaves your browser.</p>
+</div></footer>
+<script type="module" src="assets/ui.js"></script>
+</body>
+</html>

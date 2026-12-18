@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hostel Finder & Rent Calculator</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header>
+  <img src="icons/icon-32.png" alt="" width="24" height="24">
+  <strong>Hostel Finder &amp; Rent Calculator</strong>
+</header>
+<nav role="tablist">
+  <button role="tab" data-tab="find" aria-selected="true">Find hostel</button>
+  <button role="tab" data-tab="rent" aria-selected="false">Prorated rent</button>
+  <button role="tab" data-tab="bill" aria-selected="false">Split bill</button>
+</nav>
+
+<section id="tab-find" role="tabpanel">
+  <form id="find">
+    <label for="city">City</label>
+    <select id="city" name="city"></select>
+    <label>Hostel for</label>
+    <div class="seg">
+      <label><input type="radio" name="kind" value="all" checked> Anyone</label>
+      <label><input type="radio" name="kind" value="boys"> Boys</label>
+      <label><input type="radio" name="kind" value="girls"> Girls</label>
+    </div>
+    <button type="submit" class="primary">Show hostels</button>
+  </form>
+  <p class="tip">Tip: type <kbd>hostel</kbd> then a space in the address bar, then a city, e.g. <em>girls lahore</em>.</p>
+  <p class="tip"><a href="#" data-open="search">Describe what you need</a> (budget, university, area) to search in plain words.</p>
+</section>
+
+<section id="tab-rent" role="tabpanel" hidden>
+  <form id="rent">
+    <label for="r-rent">Monthly rent (Rs)</label>
+    <input id="r-rent" name="rent" inputmode="numeric" value="16000">
+    <div class="two">
+      <div><label for="r-from">First day</label><input id="r-from" name="from" type="date"></div>
+      <div><label for="r-to">Last day</label><input id="r-to" name="to" type="date"></div>
+    </div>
+    <label for="r-method">Count a day as</label>
+    <select id="r-method" name="method">
+      <option value="actual">Days in that month</option>
+      <option value="thirty">Always 30 days</option>
+    </select>
+  </form>
+  <output id="rent-out" class="out"></output>
+</section>
+
+<section id="tab-bill" role="tabpanel" hidden>
+  <form id="bill">
+    <div class="two">
+      <div><label for="b-total">Bill (Rs)</label><input id="b-total" name="total" inputmode="numeric" value="12000"></div>
+      <div><label for="b-mode">Split by</label>
+        <select id="b-mode" name="mode">
+          <option value="days">Days stayed</option>
+          <option value="units">Sub-meter units</option>
+          <option value="equal">Equally</option>
+        </select></div>
+    </div>
+    <label for="b-rows">One per line: <span id="b-hint">name, days</span></label>
+    <textarea id="b-rows" name="rows" rows="4">Ali, 30
+Bilal, 30
+Hamza, 12</textarea>
+  </form>
+  <output id="bill-out" class="out"></output>
+</section>
+
+<footer>
+  <a href="#" data-open="calculators">More calculators</a>
+  <span aria-hidden="true">·</span>
+  <a href="#" data-open="home">Houstel.pk</a>
+  <span class="private">Collects no data</span>
+</footer>
+<script type="module" src="popup.js"></script>
+</body>
+</html>

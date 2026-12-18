@@ -1,0 +1,40 @@
+{
+  "name": "hostel-calc",
+  "version": "1.0.0",
+  "description": "Dependency-free calculators for hostels and shared rentals: prorated rent, bill splitting by days or sub-meter units, occupancy, profit and break-even, deposit refunds and late fees.",
+  "type": "module",
+  "main": "src/hostel-calc.js",
+  "exports": "./src/hostel-calc.js",
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "hostel",
+    "rent",
+    "prorated-rent",
+    "bill-split",
+    "electricity-bill",
+    "occupancy",
+    "break-even",
+    "pakistan",
+    "property-management",
+    "student-housing"
+  ],
+  "homepage": "https://houstel-pk.github.io/hostel-calculators/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/houstel-pk/houstel-pk.github.io.git",
+    "directory": "hostel-calculators"
+  },
+  "bugs": {
+    "url": "https://github.com/houstel-pk/houstel-pk.github.io/issues"
+  },
+  "author": "Houstel.pk <hello@houstel.pk> (https://houstel.pk)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

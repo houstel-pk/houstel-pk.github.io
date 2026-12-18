@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hostel Occupancy Rate Calculator: Cost of Empty Beds</title>
+<meta name="description" content="Find your hostel occupancy rate and how much rent empty beds cost you each month and each year.">
+<link rel="canonical" href="https://houstel-pk.github.io/hostel-calculators/occupancy.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hostel Occupancy Rate Calculator: Cost of Empty Beds">
+<meta property="og:description" content="Find your hostel occupancy rate and how much rent empty beds cost you each month and each year.">
+<meta property="og:url" content="https://houstel-pk.github.io/hostel-calculators/occupancy.html">
+<meta property="og:image" content="https://houstel-pk.github.io/hostel-calculators/assets/og.png">
+<link rel="icon" href="assets/icon-128.png" type="image/png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-calc="occupancy">
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img src="assets/icon-128.png" alt="" width="32" height="32">Hostel Calculators</a>
+<nav aria-label="Calculators"><a href="index.html">All tools</a><a href="rent-proration.html">Prorated rent</a><a href="bill-splitter.html">Bill splitter</a><a href="occupancy.html" aria-current="page">Occupancy</a><a href="hostel-profit.html">Profit</a><a href="deposit-refund.html">Deposit</a><a href="late-fee.html">Late fee</a></nav>
+</div></header>
+<main class="wrap">
+<h1>Hostel occupancy calculator</h1>
+<p class="lead">How full is your hostel, and what do the empty beds cost you? Count beds, not rooms.</p>
+<div class="calc">
+<form id="f" class="card" autocomplete="off">
+<div class="row2">
+<div><label for="beds">Total beds</label><input id="beds" name="beds" inputmode="numeric" value="40"></div>
+<div><label for="occupied">Beds filled</label><input id="occupied" name="occupied" inputmode="numeric" value="33"></div>
+</div>
+<label for="rent">Average rent per bed (Rs)</label>
+<input id="rent" name="rent" inputmode="numeric" value="16000">
+</form>
+<section id="out" class="card result" aria-live="polite"></section>
+</div>
+<h2>Questions</h2>
+<h3>Why count beds and not rooms?</h3><p>A three-seater with one resident is a filled room but two empty beds. Rent is paid per bed, so occupancy per bed is what tells you about income.</p><h3>What is rent per available bed?</h3><p>Income divided by all beds, filled or empty. It lets you compare two hostels, or two months, even when their size or prices differ.</p><h3>What occupancy should a hostel aim for?</h3><p>It depends on costs. Use the <a href="hostel-profit.html">profit and break-even calculator</a> to see the occupancy at which your hostel stops losing money.</p>
+<div class="cta"><p>Houstel shows <a href="https://houstel.pk/guide/reports-and-analytics">occupancy, empty beds and collections for each branch</a> on one screen, and lists empty beds on <a href="https://houstel.pk">Houstel.pk</a> where students search.</p></div>
+</main>
+<footer><div class="wrap">
+<p>Free and open source (MIT). Code, tests and the JavaScript library: <a href="https://github.com/houstel-pk/houstel-pk.github.io/tree/main/hostel-calculators">github.com/houstel-pk</a>.
+Made by <a href="https://houstel.pk">Houstel.pk</a>, where students find hostels across Pakistan and owners run them with
+<a href="https://houstel.pk/hostel-management-system">Houstel's hostel management software</a>.</p>
+<p>Results are estimates to help you plan. Nothing you type leaves your browser.</p>
+</div></footer>
+<script type="module" src="assets/ui.js"></script>
+</body>
+</html>
